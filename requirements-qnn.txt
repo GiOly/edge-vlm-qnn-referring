@@ -1,0 +1,11 @@
+# ONNX export, Sim-to-Device alignment, and Qualcomm QAIRT/QNN compilation
+# Note: Qualcomm QAIRT SDK (tested on 2.48.1) and Android NDK (tested on r27d)
+# must be installed separately and configured via configs/project_env.sh.
+
+numpy>=1.26.0
+onnx>=1.16.0
+onnxruntime>=1.18.0
+pillow>=10.0.0
+safetensors>=0.4.3
+torch>=2.5.0
+transformers>=4.55.0

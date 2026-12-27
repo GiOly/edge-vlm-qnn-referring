@@ -1,0 +1,11 @@
+{
+global:
+    VlmAlgoInit;
+    VlmAlgoProcess;
+    VlmAlgoReset;
+    VlmAlgoDeinit;
+    VlmGetVersion;
+    VlmErrorToString;
+local:
+    *;
+};

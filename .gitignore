@@ -1,0 +1,44 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment overrides (keep configs/project_env.example.sh)
+configs/project_env.sh
+
+# Model weights, datasets, and large binary artifacts
+models/
+data/
+artifacts/
+output/
+results/
+third_party/
+*.safetensors
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.onnx.data
+*.raw
+*.bin
+*.so
+
+# C++ / Android NDK build directories
+cpp/build/
+build/
+CMakeFiles/
+CMakeCache.txt
+
+# Logs & temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
